@@ -67,20 +67,6 @@
 - RAG、知识检索与 AI 原生应用落地
 - 全栈产品、微信小程序与 Expo / React Native 移动开发
 
-#### 🧰 常用技术栈
-
-<p>
-  <code>TypeScript</code>
-  <code>React / RN</code>
-  <code>Expo</code>
-  <code>Vue 3</code>
-  <code>Python</code>
-  <code>FastAPI</code>
-  <code>LangGraph</code>
-  <code>SQLite</code>
-  <code>Docker</code>
-</p>
-
 #### 📡 开源与交流
 
 - 🐙 [GitHub · @lkuko](https://github.com/lkuko)
